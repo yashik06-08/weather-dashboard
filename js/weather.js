@@ -8,10 +8,12 @@ async function getWeatherByCity(cityNAme) {
     const data= await http.get(url)
     return data;
 }
-async function getWeatherByLating(lat,lng) {
+async function getWeatherByLatLng(lat,lng) {
     const url = BASE_URL + `&lat=${lat} &lon= ${lng}`;
     return data;
 }
 
 getWeatherByCity("Mumbai")
     .then(data => console.log(data))
+
+getWeatherByLatLng()
