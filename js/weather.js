@@ -1,7 +1,7 @@
 
 const http = new slhttp();
 
-const API_KEY ="0a299831d86077007709eb8cac73a854";
+const API_KEY ="YOUR_API_KEY";
 const BASE_URL= `https://api.openweathermap.org/data/2.5/forecast?appid=${API_KEY}&units=metric`;
 
 

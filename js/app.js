@@ -95,7 +95,7 @@ function renderFiveDayForecasts (weatherInfos) {
     const dates = weatherInfos.filter((_,index) => index % 8 ===0).map(item => item.dt_txt);
     let output = "";
     const descriptionsAndIcons = getWeatherDescriptionsAndIcons(weatherInfos);
-    console.log(descriptionsAndIcons);
+    
     dates.forEach(function(date,index) {
         const minMax = getMinMaxTemp(weatherInfos,date);
 
